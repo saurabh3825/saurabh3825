@@ -1,0 +1,6 @@
+LinkedIn InBug Mark (LI-In-Bug.png)
+Source: Official LinkedIn Brand Guidelines Download Portal
+URL: https://brand.linkedin.com/downloads
+Package: https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/logos/in-logo.zip
+File used: in-logo/LI-In-Bug.png (635x540 RGBA)
+Usage: Used unmodified as a social profile link icon in assets/connect.svg and README.md per LinkedIn Brand Guidelines.
